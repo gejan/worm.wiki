@@ -4,7 +4,7 @@ Properties of the different species:
 |--------------|:----------:|:----------:|:---:|:---:|:-----:|:---------:|:----:|:---------:|
 |Speed         | 1/4        |   1/4      |1/4  |1/1  |  1/4  |1/4        | 1/8  | 1/4       |
 |Spawn         | grass      |desert sand |grass|water|  /    | grass     | grass| stone     |
-|Spawn length  | 5 | 4 | 4 | 4 | 4 | / | 4 | 3 | 5 |
+|Spawn length  | 5 | 4 | 4 | 4 | / | 4 | 3 | 5 |
 |Follow Objects| ✓ | ✓ | X | X | X | X | X | ✓ |
 |Follow Nodes  | sa | X | X | X | X | sa, leaves | sa, wood | sa |
 |Attacks       | ✓ | ✓ | ✓ | X | X | X | X | ✓ |
