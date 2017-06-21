@@ -1,6 +1,6 @@
 Properties of the different species:
 
-|              |Snake(green)|Snake(black)|Worm |Eel  |Nyancat|Caterpillar|Maggot|Stone Eater|
+|              |Snake (green)|Snake (black)|Worm |Eel  |Nyancat|Caterpillar|Maggot|Stone Eater|
 |--------------|:----------:|:----------:|:---:|:---:|:-----:|:---------:|:----:|:---------:|
 |Speed         | 1/4        |   1/4      |1/4  |1/1  |  1/4  |1/4        | 1/8  | 1/4       |
 |Spawn         | grass      |desert sand |grass|water|  /    | grass     | grass| stone     |
